@@ -10,7 +10,7 @@
 
 ## About
 
-Ian Reid was an Electrical Engineering master's student under Dr. McLain. He joined the MAGICC lab in 2022.
+Ian Reid is an Electrical Engineering master's student under Dr. McLain. He joined the MAGICC lab in 2022.
 
 He has an undergraduate in Mechanical Engineering from BYU.
 He is sucker for a good problem to solve no matter what it may be.
