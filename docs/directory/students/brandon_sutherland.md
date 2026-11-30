@@ -24,4 +24,6 @@ Brandon has been involved in a number of projects in the lab, most recently ROSf
 ## Papers
 
 - [Infrared-Constellation-Aided Landing of eVTOL Aircraft](https://arc.aiaa.org/doi/10.2514/6.2025-1538)
+- [ROSflight 2.0: Lean ROS 2-Based Autopilot for Unmanned Aerial Vehicles](https://doi.org/10.1109/ICUAS69441.2026.11598586)
+- [ROSplane 2.0: A Fixed-Wing Autopilot for Research](https://doi.org/10.1109/ICUAS69441.2026.11598584)
 
