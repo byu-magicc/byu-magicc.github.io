@@ -38,4 +38,4 @@ Ian has also worked on the GPS-denied landing of eVTOL aircraft using infrared l
 ## Papers
 
 - [FREDIM: Feasible Region Estimation and Decentralized Interception Method (ACC 2025)]()
-- [Infrared-Constellation-Aided Landing of eVTOL Aircraft (AIAA SciTech 2025)](https://arc.aiaa.org/doi/10.2514/6.2025-1538)S
+- [Infrared-Constellation-Aided Landing of eVTOL Aircraft (AIAA SciTech 2025)](https://arc.aiaa.org/doi/10.2514/6.2025-1538)
