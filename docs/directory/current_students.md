@@ -65,6 +65,9 @@ TEMPLATE
 
     [**<span style="font-size: 25px;">Daric Meyers</span>**](students/daric_meyers.md)
 
+-   ![](assets/james_subieta.png){ width=300px }
+
+    [**<span style="font-size: 25px;">James Subieta</span>**](students/james_subieta.md)
 </div>
 
 # Undergraduate Students
