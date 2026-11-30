@@ -32,7 +32,7 @@ The previous project James worked on was on GPS denied navigation assisting in u
 - [Air-to-Ground Radar Multi-Target-Tracking using Factor Graphs and Recursive Random Sample Consensus](https://www.ion.org/plans/abstracts.cfm?paperID=17298)
 - [Long-Range Bluetooth Smart Stake System for Soil Sensing](https://doi.org/10.1109/IETC57902.2023.10152045)
 
-## {Other Projects of Interest}
+## Other Projects of Interest
 <!-- 
 You can add other sections here if you'd like, but put interesting content on your project page if it is related to a project, creating a page for your project if necessary. In other words, only personal projects would end up here. -->
 
