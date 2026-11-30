@@ -65,7 +65,7 @@ TEMPLATE
 
     [**<span style="font-size: 25px;">Daric Meyers</span>**](students/daric_meyers.md)
 
--   ![](assets/ian_reid.jpg){ width=200px }
+-   ![](assets/ian_reid.jpg){ width=300px }
 
     [**<span style="font-size: 20px;">Ian Reid</span>**](students/ian_reid.md)
 
