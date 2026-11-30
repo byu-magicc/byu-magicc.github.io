@@ -16,16 +16,6 @@
 
     **Program**: MS Electrical and Computer Engineering
 
-    **Graduation**: Summer 2026 (unconfirmed)
-
--   ![](assets/ian_reid.jpg){ width=200px }
-
-    [**<span style="font-size: 20px;">Ian Reid</span>**](students/ian_reid.md)
-
-    **Program**: MS Electrical Engineering
-
-    **Graduation**: Summer 2026 (unconfirmed)
-
 -   ![](assets/dean_anderson.jpg){ width=200px }
 
     [**<span style="font-size: 20px;">Dean Anderson</span>**](students/dean_anderson.md)

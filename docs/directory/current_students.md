@@ -65,13 +65,19 @@ TEMPLATE
 
     [**<span style="font-size: 25px;">Daric Meyers</span>**](students/daric_meyers.md)
 
+-   ![](assets/ian_reid.jpg){ width=200px }
+
+    [**<span style="font-size: 20px;">Ian Reid</span>**](students/ian_reid.md)
+
 -   ![](assets/james_subieta.png){ width=300px }
 
     [**<span style="font-size: 25px;">James Subieta</span>**](students/james_subieta.md)
 </div>
 
+<!--
 # Undergraduate Students
 
 <div class="grid cards" markdown>
 
 </div>
+-->
