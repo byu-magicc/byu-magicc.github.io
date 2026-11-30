@@ -22,7 +22,7 @@
 
     **Program**: MS Electrical Engineering
 
-    **Thesis**: [Path Planning and Control for Vertical Takeoff and Landing Aircraft](https://scholarsarchive.byu.edu/etd/11207/) (submitted April 2026)
+    **Thesis**: [Path Planning and Control for Vertical Takeoff and Landing Aircraft](https://scholarsarchive.byu.edu/etd/11207/)
 
 </div>
 
